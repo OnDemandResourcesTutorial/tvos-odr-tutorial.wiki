@@ -44,20 +44,19 @@ Exceto por código executável(Swift, Obj-C, C e C++), arquivos gerados por ling
   https://developer.apple.com/library/content/documentation/General/Conceptual/AppleTV_PG/OnDemandResources.html
   https://code.tutsplus.com/tutorials/an-introduction-to-on-demand-resources-on-ios-and-tvos--cms-24929 
   
-**10. Existe diferenças de funcionamento da framework em cada OS da Apple? Estas diferenças poderiam prejudicar apps multi-plataforma? **
+**10. Existe diferenças de funcionamento da framework em cada OS da Apple? Estas diferenças poderiam prejudicar apps multi-plataforma?**
   O funcionamento do ODR tanto no iOS como no tvOS é basicamente o mesmo, assim como praticamente todo código Swift é semelhante nas duas plataformas. Portanto, isso não se torna uma dificuldade para apps multi-plataforma.
   
 **11. Há alguma burocracia para utilizar On-Demand Resources em um aplicativo?**
-  Na verdade a utilização do ODR é bastante simplificada em termos técnicos, já que o seu uso em código foi facilitado ao máximo possível. Contudo, existe o fato de que caso escolha usar seu próprio web server - permitido apenas em período de desenvolvimento, exceto para corporações -  este servidor precisa estar em conformidade com os Server Security Requirements da Apple, que inclui, por exemplo, uma conexão SSL. 
-https://developer.apple.com/library/content/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/IntrotoHostingODR.html#//apple_ref/doc/uid/TP40015083-CH17-SW1
+  Na verdade a utilização do ODR é bastante simplificada em termos técnicos, já que o seu uso em código foi facilitado ao máximo possível. Contudo, existe o fato de que caso escolha usar seu próprio web server - permitido apenas em período de desenvolvimento, exceto para corporações -  este servidor precisa estar em conformidade com os **Server Security Requirements** da Apple, que inclui, por exemplo, uma conexão SSL. 
+  https://developer.apple.com/library/content/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/IntrotoHostingODR.html#//apple_ref/doc/uid/TP40015083-CH17-SW1
   
 **12. Como funciona o Ciclo de Vida do On-Demand Resources?**
   Quando o aplicativo é baixado, vem somente com os pré-requisitos de ODR, conforme o usuário interage com a aplicação, esta solicita tags que representam o conjunto de recursos e usa esses recursos associados a elas, após, informa o sistema que concluiu as tarefas usando essas tags. Um tempo após essas operação o sistema remove uma ou mais dessas tags.
   
 **13. Como fazer o debug do On-Demand Resources?**   
-ODR oferece recursos para depurar problemas com transferência de arquivos, espaço de armazenamento e estado inesperado.  
-
-Problemas com transferência de arquivos são dividido em 3 segmentos:      
+ODR oferece recursos para depurar problemas com transferência de arquivos, espaço de armazenamento e estado inesperado.   
+**Problemas com transferência de arquivos** são dividido em 3 segmentos:      
 **Problemas de rede:** onde na documentação é disponibilizado o exemplo de código [Reachability](https://developer.apple.com/library/content/samplecode/Reachability/Introduction/Intro.html), que verifica o tipo de conexão e pode especificar se determinado nó de rede está acessível e outros problemas comuns de rede.
 **Tamanho do pacote de assets:** Quando um pacote de assets é grande e pode levar muito tempo para baixar. Para essas situação é recomendado fazer testes de downloads em diferentes situações.    
 **Recursos inexistentes:** este erro ocorre quando tags são inválidas e pode ser tratado pelos métodos [beginAccessingResourcesWithCompletionHandler:](https://developer.apple.com/documentation/foundation/nsbundleresourcerequest/1614840-beginaccessingresourceswithcompl) que define o código de error para **NSBundleOnDemandResourceInvalidTagError** e [conditionallyBeginAccessingResourcesWithCompletionHandler:](https://developer.apple.com/documentation/foundation/nsbundleresourcerequest/1614834-conditionallybeginaccessingresou?language=objc) onde o mais comum é errar a digitação na lista tags, para essa situação se deve comparar as tags do objeto com as tags do projeto usando [NSBundleResourceRequest](https://developer.apple.com/documentation/foundation/nsbundleresourcerequest).     
