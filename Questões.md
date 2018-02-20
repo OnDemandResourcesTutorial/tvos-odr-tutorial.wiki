@@ -333,44 +333,44 @@ O desenvolvedor deve se guiar pela notificação de falta de espaço, já que é
   Sim, através da propriedade **progress** do objeto **NSBundleResourceRequest** é possível realizar todas essas ações sobre o download dos recursos.
   
 **82. Como se livrar de um resource que não há mais utilidade? Há formas de priorizar quais resources podem ser eliminados?** 
-  Quando não há nenhum NSBundleResourceRequest com a dada tag, ela é automaticamente eliminada ou através do método endAcessingResources(). A prioridade de eliminação deve ser tratada pelo desenvolvedor.
+  Quando não há nenhum [NSBundleResourceRequest](https://developer.apple.com/documentation/foundation/nsbundleresourcerequest) com a dada tag, ela é automaticamente eliminada ou através do método [endAcessingResources](https://developer.apple.com/documentation/foundation/nsbundleresourcerequest). A prioridade de eliminação deve ser tratada pelo desenvolvedor.
   
-83. Existe alguma forma de saber se há espaço suficiente para os resources que serão baixados? 
-  Quando o espaço do disco está acabando, a notificação NSBundleResourceRequestLowDiskSpace é disparada pelo NotificationCenter e, quando é recebida, o app deve liberar quaisquer On-Demand Resources que não são necessários. O método endAcessingResources() deve ser chamado para liberar os recursos. Se o app estiver no background e não liberar espaço o suficiente, ele pode ser terminado.
+**83. Existe alguma forma de saber se há espaço suficiente para os resources que serão baixados?** 
+  Quando o espaço do disco está acabando, a notificação **NSBundleResourceRequestLowDiskSpace** é disparada pelo **NotificationCenter** e, quando é recebida, o app deve liberar quaisquer On-Demand Resources que não são necessários. O método [endAcessingResources()](https://developer.apple.com/documentation/foundation/nsbundleresourcerequest/1614843-endaccessingresources) deve ser chamado para liberar os recursos. Se o app estiver no background e não liberar espaço o suficiente, ele pode ser terminado.
   https://developer.apple.com/documentation/foundation/nsnotification.name/1614835-nsbundleresourcerequestlowdisksp
   
-84. O que é um bundle? 
+**84. O que é um bundle? **
   Bundle é um diretório estruturado com uma hierarquia padrão e que guarda código executável e recursos por eles utilizados. https://developer.apple.com/library/content/documentation/CoreFoundation/Conceptual/CFBundles/AboutBundles/AboutBundles.html
   
-85. O que é um package? 
+**85. O que é um package?** 
   Um package é um diretório que o finder apresenta para o usuário como se fosse um arquivo. https://developer.apple.com/library/content/documentation/CoreFoundation/Conceptual/CFBundles/AboutBundles/AboutBundles.html
   
-86. O que é App Slicing? 
+**86. O que é App Slicing?** 
   É o processo de criar e distribuir variantes do App Bundle para diferentes devices alvo. 
   https://help.apple.com/xcode/mac/current/#/devbbdc5ce4f
   
-87. O que é uma variante do App Bundle? 
+**87. O que é uma variante do App Bundle?**
   É um App Bundle que contém apenas a arquitetura executável e os recursos necessários apenas para o device alvo.
   https://help.apple.com/xcode/mac/current/#/devbbdc5ce4f
   
-88. Qual o host padrão para acessar On-Demand Resources? 
+**88. Qual o host padrão para acessar On-Demand Resources?** 
   Quando nenhuma URL é especificada: a AppStore é o host padrão para aplicativos já distribuídos; Xcode ou Xcode Server para aplicativos em desenvolvimento ou TestFlight para aplicativos distribuídos para teste. https://developer.apple.com/library/content/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/EnablingHosting.html#//apple_ref/doc/uid/TP40015083-CH18-SW1
   
-89. O que é Apple app transport security requirements? 
+**89. O que é Apple app transport security requirements?** 
   App Transport Security é uma feature de rede (disponível para apps e suas extensões) que requer que um app/extensão ou suporte as melhores práticas de segurança HTTPS ou declare estaticamente suas limitações de segurança através de seu Info.plist. https://developer.apple.com/library/content/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW33 https://forums.developer.apple.com/thread/6767
   
-90. Como deixar um servidor em conformidade com o Apple app transport security requirements? 
+**90. Como deixar um servidor em conformidade com o Apple app transport security requirements?** 
   É preciso ter uma conexão SSL/TTS >=1.2 com um certificado válido assinado por uma autoridade certificada/confiada. https://developer.apple.com/library/content/documentation/FileManagement/Conceptual/On_Demand_Resources_Guide/IntrotoHostingODR.html
   
-91. Como simular problemas de conexão no iPhone? 
+**91. Como simular problemas de conexão no iPhone?** 
   Com o modo desenvolvedor ativo, utilizar Network Link Conditioners.
   
-92. O que é Network Link Conditioner? 
+**92. O que é Network Link Conditioner?** 
   É uma forma de configuração no modo desenvolvedor que pode simular uma rede ruim, instável, com delay, etc. É utilizado para testes.
   
-93. Por que usar o On-Demand Resources e não download de um servidor comum? 
+**93. Por que usar o On-Demand Resources e não download de um servidor comum?** 
   Não há forma de responder isso, depende da necessidade de cada projeto. 
   
-94. É possível alterar os On-Demand Resources dinamicamente?
+**94. É possível alterar os On-Demand Resources dinamicamente?**
   Não.
   
