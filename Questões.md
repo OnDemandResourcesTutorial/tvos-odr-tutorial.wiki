@@ -339,7 +339,7 @@ O desenvolvedor deve se guiar pela notificação de falta de espaço, já que é
   Quando o espaço do disco está acabando, a notificação **NSBundleResourceRequestLowDiskSpace** é disparada pelo **NotificationCenter** e, quando é recebida, o app deve liberar quaisquer On-Demand Resources que não são necessários. O método [endAcessingResources()](https://developer.apple.com/documentation/foundation/nsbundleresourcerequest/1614843-endaccessingresources) deve ser chamado para liberar os recursos. Se o app estiver no background e não liberar espaço o suficiente, ele pode ser terminado.
   https://developer.apple.com/documentation/foundation/nsnotification.name/1614835-nsbundleresourcerequestlowdisksp
   
-**84. O que é um bundle? **
+**84. O que é um bundle?**
   Bundle é um diretório estruturado com uma hierarquia padrão e que guarda código executável e recursos por eles utilizados. https://developer.apple.com/library/content/documentation/CoreFoundation/Conceptual/CFBundles/AboutBundles/AboutBundles.html
   
 **85. O que é um package?** 
