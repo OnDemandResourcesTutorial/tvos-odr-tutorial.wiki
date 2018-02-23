@@ -11,6 +11,8 @@ Este projeto foi elaborado por desenvolvedores da Apple Developer Academy | UCB 
 | Gabriel | [@gabrielrf97](https://github.com/gabrielrf97) |
 | Ricardo Rachaus | [@ricardorachaus](https://github.com/ricardorachaus) |
 | Matheus | [@omatheus015](https://github.com/omatheus015) |
+| Luís Gustavo | [@luis-gustavo](https://github.com/orgs/OnDemandResourcesTutorial/people/luis-gustavo) |
+| Gabriel Valério | [@gbrvalerio](https://github.com/gbrvalerio) |
 
 
 
