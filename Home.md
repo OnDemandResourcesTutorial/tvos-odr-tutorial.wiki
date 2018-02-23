@@ -4,11 +4,7 @@ Este projeto foi elaborado por desenvolvedores da Apple Developer Academy | UCB 
 
 # Equipe
 
-| Nome              | GitHub | 
-| -------------------------- |
-| iOS App bundle    | df     | 
-
-| df | df |
+| Nome | GitHub |
 | -- | -- |
 | df | df |
 
