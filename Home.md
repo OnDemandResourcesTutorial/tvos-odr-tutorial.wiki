@@ -8,7 +8,7 @@ Este projeto foi elaborado por desenvolvedores da Apple Developer Academy | UCB 
 | -- | -- |
 | Marcos Fellipe | [@marcosfellipec](https://github.com/marcosfellipec) |
 | Matheus | @marcosfellipec |
-| Matheus | @marcosfellipec |
+| Gabriel | @marcosfellipec |
 | Ricardo | @marcosfellipec |
 
 
