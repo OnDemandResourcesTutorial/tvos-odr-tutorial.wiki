@@ -7,7 +7,6 @@ Este projeto foi elaborado por desenvolvedores da Apple Developer Academy | UCB 
 | Nome | GitHub |
 | -- | -- |
 | Marcos | @marcosfellipec |
-| -- | -- |
 | Marcos | @marcosfellipec |
 
 
