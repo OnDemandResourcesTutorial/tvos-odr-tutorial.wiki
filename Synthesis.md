@@ -1,5 +1,3 @@
-# Synthesis
-
 - O que é On-Demand Resources (API e Conceito).
 - Para que serve On-Demand Resources.
 - Como usar o On-Demand Resources.
