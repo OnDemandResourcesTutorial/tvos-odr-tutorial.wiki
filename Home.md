@@ -10,7 +10,7 @@ Este projeto foi elaborado por desenvolvedores da Apple Developer Academy | UCB 
 | Bruno Chagas | [@bruno3chagas](https://github.com/bruno3chagas) |
 | Gabriel | [@gabrielrf97](https://github.com/gabrielrf97) |
 | Ricardo Rachaus | [@ricardorachaus](https://github.com/ricardorachaus) |
-| Matheus | @marcosfellipec |
+| Matheus | [@omatheus015](https://github.com/omatheus015) |
 
 
 
