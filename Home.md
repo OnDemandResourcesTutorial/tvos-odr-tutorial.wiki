@@ -6,5 +6,5 @@ Este projeto foi elaborado por desenvolvedores da Apple Developer Academy | UCB 
 
 | Nome              | GitHub | 
 | -------------------------- |
-| iOS App bundle    | df       | 
+| iOS App bundle    | df     | 
 
