@@ -7,9 +7,10 @@ Este projeto foi elaborado por desenvolvedores da Apple Developer Academy | UCB 
 | Nome | GitHub |
 | -- | -- |
 | Marcos Fellipe | [@marcosfellipec](https://github.com/marcosfellipec) |
-| Matheus | @marcosfellipec |
+| Bruno Chagas | [@bruno3chagas](https://github.com/bruno3chagas) |
 | Gabriel | @marcosfellipec |
-| Ricardo | @marcosfellipec |
+| Ricardo Rachaus | [@ricardorachaus](https://github.com/ricardorachaus) |
+| Matheus | @marcosfellipec |
 
 
 
